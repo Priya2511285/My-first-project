@@ -27,6 +27,10 @@ ALTER TABLE students RENAME COLUMN id TO student_id;
 
 DELETE FROM students WHERE name = 'Divya';
 
+
 TRUNCATE TABLE students;
 
 DROP TABLE students;
+
+
+-- test push
